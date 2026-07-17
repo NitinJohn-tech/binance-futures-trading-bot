@@ -13,7 +13,7 @@ load_dotenv()
 API_KEY = os.getenv("BINANCE_API_KEY")
 SECRET_KEY = os.getenv("BINANCE_SECRET_KEY")
 
-# This is the endpoint that worked for you
+
 BASE_URL = "https://demo-fapi.binance.com"
 
 session = requests.Session()
