@@ -60,7 +60,7 @@ trading_bot/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/NitinJohn-tech/trading_bot.git
+git clone https://github.com/NitinJohn-tech/binance-futures-trading-bot.git
 cd trading_bot
 ```
 
