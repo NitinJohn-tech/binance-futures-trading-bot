@@ -23,7 +23,7 @@ A simplified Python trading bot for the **Binance Futures Demo (USDT-M)**. This 
 ## Project Structure
 
 ```text
-trading_bot/
+binance-futures-trading-bot/
 │
 ├── bot/
 │   ├── __init__.py
@@ -61,7 +61,7 @@ trading_bot/
 
 ```bash
 git clone https://github.com/NitinJohn-tech/binance-futures-trading-bot.git
-cd trading_bot
+cd binance-futures-trading-bot
 ```
 
 ### 2. Create a virtual environment
